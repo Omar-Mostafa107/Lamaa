@@ -1,0 +1,85 @@
+/* ==========================================================================
+   LAMAA | لَمعة — Design System Tokens
+   Editorial Automotive Art Direction: Warm Limestone, Obsidian, Racing Olive, Burnished Amber
+   ========================================================================== */
+
+:root {
+  /* Palette — Surfaces */
+  --surface-ivory: #F6F3EC;
+  --surface-ivory-elevated: #FAF8F3;
+  --surface-sand: #EAE3D5;
+  --surface-obsidian: #141614;
+  --surface-obsidian-soft: #1D201D;
+  --surface-olive: #233228;
+  --surface-olive-deep: #19241D;
+
+  /* Palette — Ink */
+  --ink-primary: #171916;
+  --ink-secondary: #4E5049;
+  --ink-muted: #707068;
+  --ink-on-dark: #F6F3EC;
+  --ink-on-dark-secondary: #CFCAC0;
+  --ink-on-dark-muted: #9D988E;
+
+  /* Palette — Accents & Feedback */
+  --accent-amber: #A86428;
+  --accent-amber-hover: #8F531F;
+  --accent-amber-on-dark: #D69657;
+  --status-error: #9E3328;
+  --status-error-bg: #F9ECEA;
+  --status-success: #23533A;
+  --status-success-bg: #EAF3EE;
+
+  /* Hairlines & Borders */
+  --border-subtle: rgba(23, 25, 22, 0.13);
+  --border-strong: rgba(23, 25, 22, 0.28);
+  --border-dark-subtle: rgba(246, 243, 236, 0.15);
+  --border-dark-strong: rgba(246, 243, 236, 0.32);
+
+  /* Typography Families */
+  --font-display-en: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body-en: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display-ar: 'Amiri', 'IBM Plex Sans Arabic', Georgia, serif;
+  --font-body-ar: 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Active Font Variables (switched by html[lang]) */
+  --font-display: var(--font-display-ar);
+  --font-body: var(--font-body-ar);
+
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.35rem;
+  --text-2xl: clamp(1.65rem, 2.4vw, 2.25rem);
+  --text-3xl: clamp(2.1rem, 3.6vw, 3.25rem);
+  --text-hero: clamp(2.5rem, 5.2vw, 4.75rem);
+
+  /* Layout & Spacing */
+  --container-max: 1320px;
+  --gutter: clamp(1.25rem, 3.5vw, 3rem);
+  --section-space: clamp(4.5rem, 8vw, 7.5rem);
+  --nav-height: 76px;
+
+  /* Architectural Shape Language (minimal crisp corners) */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 650ms;
+}
+
+html[lang="en"] {
+  --font-display: var(--font-display-en);
+  --font-body: var(--font-body-en);
+}
+
+html[lang="ar"] {
+  --font-display: var(--font-display-ar);
+  --font-body: var(--font-body-ar);
+}
