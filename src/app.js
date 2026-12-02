@@ -1,7 +1,3 @@
-/**
- * LAMAA | لَمعة — Main Application Orchestrator
- * Handles RTL/LTR direction sync, rendering, delegated events, slider physics, and scroll reveals.
- */
 (function () {
   var store = window.LAMAA_STORE;
   var C = window.LAMAA_COMPONENTS;
